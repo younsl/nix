@@ -32,6 +32,7 @@ Single-letter aliases are load-bearing in daily use. Never rename or shadow them
 | Command | Expands to | Source |
 |---|---|---|
 | c | claude (often c --worktree) | alias |
+| h | herdr | alias |
 | k | kubectl | oh-my-zsh kubectl plugin |
 | s CONTEXT | switch CONTEXT (kubeswitch) | alias + switcher init zsh |
 | j DIR | jump to a frecent directory | oh-my-zsh autojump plugin |

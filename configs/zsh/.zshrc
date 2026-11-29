@@ -180,6 +180,8 @@ docker-nuke() { _container_nuke }
 #----------------------------------
 alias c=claude
 
+alias h=herdr
+
 #----------------------------------
 # terragrunt, kubectl, steampipe
 #----------------------------------
