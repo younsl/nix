@@ -60,16 +60,9 @@
     "skill-creator@claude-plugins-official": true,
     "frontend-design@claude-plugins-official": true,
     "gopls-lsp@claude-plugins-official": true,
-    "caveman@caveman": true,
     "eli5@claude-community": true
   },
   "extraKnownMarketplaces": {
-    "caveman": {
-      "source": {
-        "source": "github",
-        "repo": "JuliusBrussee/caveman"
-      }
-    },
     "claude-community": {
       "source": {
         "source": "github",
@@ -77,7 +70,6 @@
       }
     }
   },
-  "outputStyle": "Caveman",
   "effortLevel": "high",
   "modelSettings": {
     "claude-opus-5-5": {
