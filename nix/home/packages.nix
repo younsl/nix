@@ -28,7 +28,6 @@
     go
     gopls
     govulncheck
-    helm-docs
     helm-ls
     herdr
     htop
