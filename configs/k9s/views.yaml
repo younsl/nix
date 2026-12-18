@@ -23,14 +23,15 @@ views:
       - IMAGE VERSION:.spec.containers[0].image|split(":")|.[-1]|RS
       - NDOTS:.spec.dnsConfig.options[?(@.name=="ndots")].value|RS
 
-  # Shows Istio ambient mesh membership (dataplane mode) and Goldilocks
-  # VPA recommendation opt-in so labeled namespaces can be spotted and filtered
+  # Shows Istio ambient mesh membership (dataplane mode), the bound waypoint,
+  # and Goldilocks VPA recommendation opt-in so labeled namespaces can be spotted and filtered
   v1/namespaces:
     sortColumn: NAME:asc
     columns:
       - NAME
       - STATUS
       - AMBIENT:.metadata.labels.istio\.io/dataplane-mode|S
+      - WAYPOINT:.metadata.labels.istio\.io/use-waypoint|S
       - GOLDILOCKS:.metadata.labels.goldilocks\.fairwinds\.com/enabled|S
       - AGE
 
