@@ -11,7 +11,6 @@
     cargo-audit
     cargo-edit
     cargo-llvm-cov
-    cargo-zigbuild
     crane
     curl
     duckdb
