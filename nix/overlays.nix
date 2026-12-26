@@ -7,7 +7,4 @@ final: prev: {
     nativeCheckInputs = [ ];
     env = { };
   };
-
-  # its integration tests fail inside the darwin build sandbox and darwin has no cached build
-  cargo-llvm-cov = prev.cargo-llvm-cov.overrideAttrs { doCheck = false; };
 }

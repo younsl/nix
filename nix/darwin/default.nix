@@ -25,8 +25,13 @@
   users.users.${user}.home = "/Users/${user}";
 
   environment.variables = {
-    EDITOR = "vi";
-    VISUAL = "vi";
+    EDITOR = "nvim";
+    VISUAL = "nvim";
+  };
+
+  security.pam.services.sudo_local = {
+    touchIdAuth = true;
+    reattach = true;
   };
 
   programs.zsh = {
