@@ -26,6 +26,8 @@
 
   environment.variables = {
     EDITOR = "nvim";
+    # curl cannot open the default CA bundle in the Nix store on this machine
+    NIX_SSL_CERT_FILE = "/etc/nix/macos-keychain.crt";
     VISUAL = "nvim";
   };
 
